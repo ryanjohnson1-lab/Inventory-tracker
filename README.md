@@ -1,0 +1,2 @@
+# Inventory-tracker
+THIS WAS COMPLETLY GENERATED WITH AI
