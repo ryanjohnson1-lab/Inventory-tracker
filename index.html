@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1> Inventory Tracker</h1>
+    </header>
+
+    <main>
+
+        <!-- CATEGORY PANEL -->
+        <section class="panel">
+
+            <h2>Categories</h2>
+
+            <div class="add-category">
+
+                <input
+                    type="text"
+                    id="categoryName"
+                    placeholder="New Category">
+
+                <button id="addCategoryBtn">
+                    Add Category
+                </button>
+
+            </div>
+
+            <ul id="categoryList">
+
+            </ul>
+
+        </section>
+
+
+        <!-- ITEM PANEL -->
+        <section class="panel">
+
+            <h2>Items</h2>
+
+            <div class="item-form">
+
+                <input
+                    type="text"
+                    id="itemName"
+                    placeholder="Item Name">
+
+                <select id="itemCategory">
+                    <option value="">Select Category</option>
+                </select>
+
+                <input
+                    type="number"
+                    id="itemPrice"
+                    placeholder="Price"
+                    step="0.01"
+                    min="0">
+
+                <input
+                    type="number"
+                    id="itemStock"
+                    placeholder="Starting Stock"
+                    min="0">
+
+                <input
+                    type="file"
+                    id="itemImage"
+                    accept="image/*">
+
+                <button id="addItemBtn">
+                    Add Item
+                </button>
+
+            </div>
+
+            <hr>
+
+            <input
+                type="text"
+                id="searchBox"
+                placeholder="Search Items...">
+
+            <div id="itemContainer">
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOPPING CART -->
+        <section class="panel">
+
+            <h2>Shopping Cart</h2>
+
+            <div id="cartItems">
+
+            </div>
+
+            <hr>
+
+            <h2 id="cartTotal">
+                Total: $0.00
+            </h2>
+
+            <button id="completeSaleBtn">
+                Complete Sale
+            </button>
+
+            <button id="clearCartBtn">
+                Clear Cart
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- EDIT ITEM WINDOW -->
+    <div id="editModal" class="modal hidden">
+
+        <div class="modal-content">
+
+            <h2>Edit Item</h2>
+
+            <input
+                type="text"
+                id="editName"
+                placeholder="Item Name">
+
+            <select id="editCategory">
+
+            </select>
+
+            <input
+                type="number"
+                id="editPrice"
+                placeholder="Price"
+                step="0.01">
+
+            <input
+                type="number"
+                id="editStock"
+                placeholder="Stock">
+
+            <input
+                type="file"
+                id="editImage"
+                accept="image/*">
+
+            <div class="modalButtons">
+
+                <button id="saveEditBtn">
+                    Save
+                </button>
+
+                <button id="cancelEditBtn">
+                    Cancel
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

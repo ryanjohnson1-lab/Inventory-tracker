@@ -1,0 +1,386 @@
+/* ---------- GENERAL ---------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f4f8;
+    color:#222;
+}
+
+header{
+    background:#2563eb;
+    color:white;
+    padding:20px;
+    text-align:center;
+    font-size:1.4rem;
+    box-shadow:0 3px 8px rgba(0,0,0,.2);
+}
+
+main{
+    display:grid;
+    grid-template-columns:300px 1fr 350px;
+    gap:20px;
+    padding:20px;
+}
+
+/* ---------- PANELS ---------- */
+
+.panel{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 3px 10px rgba(0,0,0,.12);
+}
+
+.panel h2{
+    margin-bottom:15px;
+}
+
+/* ---------- INPUTS ---------- */
+
+input,
+select,
+button{
+    width:100%;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+button{
+    cursor:pointer;
+    background:#2563eb;
+    color:white;
+    border:none;
+    transition:.2s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+button:active{
+    transform:scale(.98);
+}
+
+hr{
+    margin:20px 0;
+}
+
+/* ---------- CATEGORY LIST ---------- */
+
+#categoryList{
+    list-style:none;
+}
+
+.categoryCard{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:8px;
+    background:#edf2ff;
+}
+
+.categoryButtons{
+    display:flex;
+    gap:5px;
+}
+
+.categoryButtons button{
+    width:auto;
+    margin:0;
+}
+
+/* ---------- ITEM CARDS ---------- */
+
+#itemContainer{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:20px;
+}
+
+.itemCard{
+
+    background:white;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+
+    transition:.2s;
+}
+
+.itemCard:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.itemCard img{
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:cover;
+
+    background:#ddd;
+
+}
+
+.itemInfo{
+
+    padding:15px;
+
+}
+
+.itemInfo h3{
+
+    margin-bottom:10px;
+
+}
+
+.itemInfo p{
+
+    margin:6px 0;
+
+}
+
+.stock{
+
+    font-weight:bold;
+
+    color:#059669;
+
+}
+
+.outStock{
+
+    color:#dc2626;
+
+}
+
+/* ---------- ITEM BUTTONS ---------- */
+
+.itemButtons{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:8px;
+
+    margin-top:10px;
+
+}
+
+.itemButtons button{
+
+    margin:0;
+
+}
+
+.deleteBtn{
+
+    background:#dc2626;
+
+}
+
+.deleteBtn:hover{
+
+    background:#b91c1c;
+
+}
+
+.editBtn{
+
+    background:#f59e0b;
+
+}
+
+.editBtn:hover{
+
+    background:#d97706;
+
+}
+
+.stockBtn{
+
+    background:#16a34a;
+
+}
+
+.stockBtn:hover{
+
+    background:#15803d;
+
+}
+
+.removeBtn{
+
+    background:#ef4444;
+
+}
+
+.removeBtn:hover{
+
+    background:#dc2626;
+
+}
+
+.cartBtn{
+
+    background:#7c3aed;
+
+}
+
+.cartBtn:hover{
+
+    background:#6d28d9;
+
+}
+
+/* ---------- SHOPPING CART ---------- */
+
+#cartItems{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.cartItem{
+
+    background:#eef2ff;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.cartButtons{
+
+    display:flex;
+
+    gap:5px;
+
+}
+
+.cartButtons button{
+
+    width:auto;
+
+    margin:0;
+
+}
+
+#cartTotal{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+/* ---------- MODAL ---------- */
+
+.modal{
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.55);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+.modal-content{
+
+    width:450px;
+
+    max-width:95%;
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:25px;
+
+}
+
+.modalButtons{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+/* ---------- TABLET ---------- */
+
+@media(max-width:1100px){
+
+main{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/* ---------- PHONE ---------- */
+
+@media(max-width:700px){
+
+#itemContainer{
+
+grid-template-columns:1fr;
+
+}
+
+header{
+
+font-size:1rem;
+
+}
+
+}
